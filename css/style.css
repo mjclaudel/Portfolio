@@ -1,0 +1,160 @@
+/* Global Properties */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #1f2233;
+    font-family: "Baloo Tamma 2", cursive;
+}
+
+
+/* Main Heading Font */
+
+.m-heading {
+    font-family: "Roboto Slab", serif;
+}
+
+
+/* Navigation */
+
+.navigation-link {
+    border: 2px solid transparent;
+    margin-left: 32px;
+    margin-right: 8px;
+}
+
+.navigation-link:hover {
+    width: fit-content;
+    text-decoration: none;
+    border-bottom: 2px solid #f5ba09;
+    transition: 0.5s ease;
+}
+
+
+/* Aligning items in main row */
+
+.main_row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(../images/homeBackground-5472.jpg);
+    background-size: 100% 100%;
+    border-radius: 0.5rem;
+}
+
+@media (min-width: 310px) {
+    .main_row {
+        background-image: url(../images/homebackground-640.jpeg);
+        height: 30vh;
+    }
+    h1 {
+        font-size: 35px !important;
+    }
+    h2 {
+        font-size: 25px !important;
+    }
+}
+
+@media (min-width: 768px) {
+    .main_row {
+        background-image: url(../images/homeBackground-5472.jpg);
+        height: 80vh;
+    }
+    h1 {
+        font-size: 50px !important;
+    }
+    h2 {
+        font-size: 40px !important;
+    }
+}
+
+
+/* Changing Name Font sixe */
+
+.main_row h1 {
+    font-size: 5rem;
+}
+
+
+/* Making the main image the size of the screen */
+
+
+/*
+.main_row img {
+    width: 100vh;
+    height: 100vh;
+    opacity: 0;
+}*/
+
+
+/* About Section */
+
+.about {
+    background: #313552;
+    border-radius: 0.5rem;
+    margin-top: 2%;
+    margin-bottom: 2%;
+}
+
+.card {
+    width: auto;
+    border-bottom: 8px solid #f5ba09;
+    margin: auto;
+}
+
+
+/* Social Media Section */
+
+#social-media {
+    background: #313552;
+}
+
+
+/* Add color to Social Media Links */
+
+.media_link {
+    padding: 1rem;
+    max-width: 15rem;
+    margin-left: 1rem;
+    margin-bottom: 1rem;
+    border: 2px solid #f5ba09;
+    border-radius: 0.5rem;
+}
+
+.media_link a:hover {
+    text-decoration: none;
+}
+
+
+/* Resume */
+
+.profile-pic {
+    width: 100%;
+}
+
+h5,
+.card-body .fa-solid {
+    color: #f5ba09;
+}
+
+h6 a {
+    color: inherit;
+}
+
+.skill {
+    font-size: 28pt;
+    margin-right: 10px;
+}
+
+.hobby .fa-solid {
+    font-size: 26px;
+    margin-right: 8px;
+    color: black;
+}
+
+.progress-bar {
+    background-color: #f5ba09;
+    height: 100%;
+}
